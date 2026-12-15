@@ -1,0 +1,8 @@
+project:
+  name: project_name
+  random_state: 42
+
+data:
+  raw_path: data/raw/
+  interim_path: data/interim/
+  processed_path: data/processed/
